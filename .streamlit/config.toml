@@ -1,8 +1,0 @@
-[theme]
-base = "light"
-primaryColor = "#1f4e79"
-backgroundColor = "#ffffff"
-secondaryBackgroundColor = "#f3f4f5"
-textColor = "#1c2126"
-baseRadius = "small"
-showWidgetBorder = true
